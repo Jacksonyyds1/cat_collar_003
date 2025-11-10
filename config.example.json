@@ -1,0 +1,9 @@
+{
+  "server_url": "https://catcollar.intretech.com/DeviceFile/Upload",
+  "device_id": "COLLAR_001",
+  "api_key": "your-api-key-here",
+  "auth_token": "",
+  "timeout": 30,
+  "max_retries": 3,
+  "retry_delay": 2
+}
